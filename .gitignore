@@ -1,0 +1,30 @@
+# Compiled Java / Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.class
+
+# Word temp lock files
+~$*.docx
+*.tmp
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & Backups
+logs/
+*.log
+*.sql.gz
+backups/
+pgdata/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.iml
